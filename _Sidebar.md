@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/gaoac/gatsby-blog/wiki)
